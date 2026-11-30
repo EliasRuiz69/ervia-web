@@ -5,6 +5,7 @@ import { Logo } from "@/components/brand/logo";
 import { Brand } from "@/components/ui/brand";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { Container } from "./container";
+import { CookiePreferencesLink } from "./cookie-preferences-link";
 import { deferOffscreen } from "./section";
 import { SERVICES } from "@/config/services";
 import { LEGAL_LINKS, SITE, SOCIAL_LINKS, WHATSAPP_ENABLED } from "@/config/site";
@@ -84,6 +85,7 @@ export function Footer() {
               {label}
             </Link>
           ))}
+          <CookiePreferencesLink className={cn(footerLink, "text-left")} />
         </nav>
 
         {hasSocial && (

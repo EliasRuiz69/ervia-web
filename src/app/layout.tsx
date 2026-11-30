@@ -4,6 +4,8 @@ import "./globals.css";
 import { AnchorAlign } from "@/components/layout/anchor-align";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import { CookieBanner } from "@/components/layout/cookie-banner";
+import { MetaPixel } from "@/components/analytics/meta-pixel";
 import { SEO, SITE } from "@/config/site";
 import { IS_STAGING } from "@/lib/env";
 
@@ -95,6 +97,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <Footer />
+        <CookieBanner />
+        <MetaPixel />
         <AnchorAlign />
       </body>
     </html>
