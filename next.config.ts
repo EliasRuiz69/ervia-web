@@ -12,6 +12,8 @@ import type { NextConfig } from "next";
  *    enseguida en lugar de dejar una CSP abierta. Por eso `pnpm build` ejecuta los dos pasos.
  *  - Cloudflare Web Analytics (beacon, sin cookies): static.cloudflareinsights.com (script) y
  *    cloudflareinsights.com (envío de la medición). Si no se activa en el panel de Cloudflare, no se usan.
+ *  - Meta Pixel (solo se carga con consentimiento del visitante): connect.facebook.net (script y
+ *    configuración), www.facebook.com (envío de eventos por connect-src y la imagen /tr de respaldo por img-src).
  *  - style-src-attr 'unsafe-inline': solo para atributos style="" (los usan los componentes). Las etiquetas
  *    <style> siguen restringidas a 'self' + hashes. Un atributo style no puede ejecutar código.
  */
@@ -22,12 +24,12 @@ const CSP_BF_STYLE_MARKER = "__CSP_BF_STYLE_HASHES__";
 
 const csp = [
   "default-src 'self'",
-  `script-src 'self' ${CSP_SCRIPT_MARKER} https://static.cloudflareinsights.com`,
+  `script-src 'self' ${CSP_SCRIPT_MARKER} https://static.cloudflareinsights.com https://connect.facebook.net`,
   `style-src 'self' ${CSP_STYLE_MARKER}`,
   "style-src-attr 'unsafe-inline'",
-  "img-src 'self'",
+  "img-src 'self' https://www.facebook.com",
   "font-src 'self'",
-  "connect-src 'self' https://cloudflareinsights.com",
+  "connect-src 'self' https://cloudflareinsights.com https://www.facebook.com https://connect.facebook.net",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",
