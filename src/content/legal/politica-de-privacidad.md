@@ -1,6 +1,6 @@
 # Política de Privacidad
 
-Última actualización: 3 de noviembre de 2026 · ervia.tech
+Última actualización: 29 de noviembre de 2026 · ervia.tech
 
 **Aviso de Privacidad integral.** Este documento explica qué datos personales tratamos en ERVIA, para qué, con quién los compartimos, cuánto tiempo los guardamos y cómo puedes ejercer tus derechos. Lo publicamos para cumplir la **Ley Federal de Protección de Datos Personales en Posesión de los Particulares** (LFPDPPP, publicada en el Diario Oficial de la Federación el 20 de marzo de 2025) y las demás normas aplicables.
 
@@ -10,6 +10,7 @@
 - Si nos encargas el **acompañamiento de tu tesis**, tus documentos se guardan en un servidor privado que administra ERVIA y solo los ven las personas que te acompañan. Para analizarlos usamos la IA de Claude (Anthropic), que **no usa tus documentos para entrenar sus modelos**.
 - Al terminar el acompañamiento **borramos tus documentos** en un máximo de 30 días, o antes si nos lo pides.
 - Nuestro servidor y algunos proveedores que usamos (por ejemplo, Anthropic, Google o WhatsApp) están **fuera de México**, sobre todo en Estados Unidos. Abajo te decimos cuáles.
+- Solo si aceptas las **cookies de marketing**, medimos nuestros anuncios en Facebook e Instagram con el Meta Pixel. Puedes rechazarlas o cambiar tu decisión cuando quieras, y el sitio funciona igual.
 - Puedes pedirnos en cualquier momento ver, corregir o borrar tus datos, u oponerte a que los usemos, escribiendo a [info@ervia.tech](mailto:info@ervia.tech).
 
 ## 1. Quién es responsable de tus datos
@@ -61,6 +62,7 @@ Nuestro número de WhatsApp lo contesta un **asistente automático** con intelig
 
 - Estadísticas de visitas, en conjunto y sin cookies (Cloudflare Web Analytics)
 - Datos técnicos que cualquier servidor web registra para funcionar y protegerse: dirección IP, fecha y hora, página visitada y tipo de navegador
+- **Solo si aceptas las cookies de marketing** (Meta Pixel): los identificadores de las cookies `_fbp` y `_fbc`, las páginas que visitas, los clics en los botones de WhatsApp y el hecho de que enviaste el formulario (sin su contenido), además de datos técnicos del navegador. Se envían a Meta para medir nuestros anuncios.
 
 ### 2.6 Datos sensibles
 
@@ -88,6 +90,7 @@ Los datos sensibles son los más íntimos: por ejemplo, los de salud, origen ét
 - Pedirte tu opinión con una encuesta
 - Contar tu caso como ejemplo. **Siempre sin tu nombre**, salvo que nos des permiso por escrito. **Nunca mostraremos el contenido de tu tesis.**
 - Hacer estadísticas internas para mejorar nuestros servicios
+- Medir y mejorar nuestros anuncios en Facebook e Instagram, **solo si aceptas las cookies de marketing** en el aviso del sitio (puedes retirarlo en "Preferencias de cookies", en el pie de página)
 
 **Para negarte** a cualquiera de estos usos, escríbenos a [info@ervia.tech](mailto:info@ervia.tech) con el asunto *"No a usos adicionales"* o dínoslo por WhatsApp. Puedes hacerlo antes de darnos tus datos o en cualquier momento después.
 
@@ -122,11 +125,16 @@ Como ves en la tabla, nuestro servidor y varios proveedores están en otros paí
 
 ### 4.3 Transferencias a terceros
 
-**No transferimos tus datos a terceros para que los usen para sus propios fines.** La única excepción son las autoridades, cuando una ley o una orden judicial nos obligue. En ese caso la ley no exige tu consentimiento.
+**No transferimos tus datos a terceros para que los usen para sus propios fines**, con dos excepciones:
+
+- **Las autoridades**, cuando una ley o una orden judicial nos obligue. En ese caso la ley no exige tu consentimiento.
+- **Meta Platforms, Inc.**, solo si aceptas las cookies de marketing. El Meta Pixel le envía los datos de tu visita que describimos en la sección 2.5 para que midamos nuestros anuncios, y Meta puede tratarlos según sus propias condiciones (consúltalas en su [Política de cookies](https://www.facebook.com/privacy/policies/cookies/)). Sus servidores están fuera de México, sobre todo en Estados Unidos. Si rechazas las cookies de marketing, no se envía nada a Meta.
 
 ## 5. Cookies
 
-Este sitio **no usa cookies de seguimiento ni cookies de analítica**. Para saber cuántas personas lo visitan usamos Cloudflare Web Analytics, que no usa cookies. Tienes el detalle en nuestra [Política de Cookies](/politica-de-cookies). Si algún día usamos cookies de ese tipo, te pediremos permiso antes.
+Este sitio **no usa cookies propias ni de analítica**. Para saber cuántas personas lo visitan usamos Cloudflare Web Analytics, que no usa cookies.
+
+**Solo si aceptas** el aviso de cookies, usamos el **Meta Pixel**, que instala cookies de marketing (`_fbp` y `_fbc`) para medir nuestros anuncios. Si eliges "Solo necesarias", el Meta Pixel no se carga y no se instala ninguna de esas cookies. Puedes cambiar tu decisión en cualquier momento en "Preferencias de cookies", en el pie de página. Tienes el detalle en nuestra [Política de Cookies](/politica-de-cookies).
 
 ## 6. Cuánto tiempo guardamos tus datos
 

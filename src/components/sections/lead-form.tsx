@@ -17,6 +17,7 @@ import {
   type Origen,
 } from "@/lib/lead-shared";
 import type { LeadField } from "@/lib/lead";
+import { trackMetaEvent } from "@/lib/meta-pixel";
 import { cn } from "@/lib/utils";
 
 /** Orden de los campos en pantalla (para enfocar el primero con error). */
@@ -128,6 +129,8 @@ export function LeadForm({
       if (response.ok && data?.ok) {
         setSentName(result.data.nombre.split(/\s+/)[0]);
         setStatus("success");
+        // Evento "Lead" del Meta Pixel: solo si la persona aceptó las cookies de marketing. Sin datos personales.
+        trackMetaEvent("Lead", { content_name: origen });
       } else {
         setErrorKind(response.status === 429 ? "rate" : "generic");
         setStatus("error");

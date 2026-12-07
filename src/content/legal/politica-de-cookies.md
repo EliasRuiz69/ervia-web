@@ -1,6 +1,6 @@
 # Política de Cookies
 
-_Última actualización: 3 de noviembre de 2026 · ervia.tech_
+_Última actualización: 29 de noviembre de 2026 · ervia.tech_
 
 > Esta Política explica qué son las cookies, cuáles utilizamos en **ervia.tech**, para qué sirven y cómo puede gestionarlas o desactivarlas. Su uso se rige por la **Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)** y los lineamientos de la **Secretaría Anticorrupción y Buen Gobierno**.
 
@@ -38,7 +38,7 @@ El responsable del uso de cookies en ervia.tech es:
 ### 3.1 Según su origen
 
 -   **Cookies propias (first-party):** instaladas directamente por ERVIA desde el dominio ervia.tech.
--   **Cookies de terceros (third-party):** instaladas por proveedores externos cuyos servicios estén integrados en el Sitio. Actualmente el Sitio no integra servicios de terceros que instalen cookies de seguimiento o publicidad.
+-   **Cookies de terceros (third-party):** instaladas por proveedores externos cuyos servicios estén integrados en el Sitio. El Sitio integra el **Meta Pixel** de Meta Platforms, Inc., que instala cookies de medición publicitaria únicamente con su consentimiento previo (ver secciones 4 y 5).
 
 ### 3.2 Según su duración
 
@@ -54,12 +54,17 @@ Estas son las categorías habituales de cookies y su situación en este Sitio:
 | [Necesarias] | No | Permiten la navegación básica del Sitio y el acceso a áreas seguras. Sin ellas el Sitio no funciona correctamente. | El Sitio no instala cookies propias. La infraestructura de seguridad de Cloudflare puede usar cookies técnicas estrictamente necesarias (ver sección 4). |
 | [Analíticas] | Sí | Recopilan información agregada y anónima sobre cómo los visitantes usan el Sitio para mejorarlo. | No. La única analítica del Sitio es Cloudflare Web Analytics, que no instala cookies. |
 | [Funcionales] | Sí | Recuerdan sus elecciones (idioma, región, configuración) para ofrecer una experiencia más personalizada. | No. |
-| [Marketing] | Sí | Rastrean la actividad de navegación para publicidad relevante. | No. El Sitio no usa Google Analytics, Meta Pixel ni ninguna cookie de seguimiento o publicidad. |
+| [Marketing] | Sí | Rastrean la actividad de navegación para publicidad relevante. | Sí, solo con su consentimiento: Meta Pixel (Meta Platforms, Inc.), para medir y optimizar nuestras campañas publicitarias. |
 | [Redes sociales] | Sí | Permiten compartir contenido en redes sociales e interactuar con botones integrados. Son gestionadas por las propias plataformas. | No. El Sitio no integra botones ni complementos de redes sociales. |
 
 ## 4. Listado Detallado de Cookies
 
-Actualmente el Sitio **no instala cookies propias ni de terceros de análisis, seguimiento o publicidad**, por lo que no hay un listado de cookies que mostrar. En particular, el Sitio no usa Google Analytics ni Meta Pixel.
+El Sitio **no instala cookies propias** y no usa Google Analytics. Las únicas cookies de seguimiento o publicidad son las del **Meta Pixel**, que solo se cargan si usted las acepta:
+
+| Cookie | Proveedor | Finalidad | Duración |
+| --- | --- | --- | --- |
+| `_fbp` | Meta Platforms, Inc. | Identifica el navegador para medir visitas y el rendimiento de nuestros anuncios en Facebook e Instagram. | Hasta 3 meses |
+| `_fbc` | Meta Platforms, Inc. | Conserva el identificador del anuncio sobre el que se hizo clic para atribuir la visita a la campaña. Solo aparece si llega desde un anuncio de Meta. | Hasta 3 meses |
 
 **Analítica.** Para conocer de forma agregada cuántas personas visitan el Sitio usamos Cloudflare Web Analytics, que no instala cookies ni utiliza almacenamiento local para identificar a los visitantes.
 
@@ -75,15 +80,15 @@ Actualmente el Sitio **no instala cookies propias ni de terceros de análisis, s
 
 [Con consentimiento]
 
-**Resto de cookies** (analíticas, funcionales, marketing, redes sociales): solo podrían instalarse con su consentimiento previo. El Sitio no las utiliza y, por eso, no muestra banner de cookies.
+**Cookies de marketing (Meta Pixel):** solo se instalan con su consentimiento previo, que puede otorgar o rechazar en el aviso de cookies del Sitio. Si lo rechaza, el Meta Pixel no se carga. Las demás categorías (analíticas con cookies, funcionales, redes sociales) no se utilizan.
 
-> Como el Sitio no usa cookies no esenciales, no hay preferencias de cookies que configurar. Si esto cambia, se le pedirá su consentimiento antes de instalarlas y podrá retirarlo en cualquier momento.
+> Puede retirar su consentimiento en cualquier momento desde el panel de preferencias de cookies del pie de página o borrando las cookies de su navegador.
 
 ## 6. Cómo Gestionar y Desactivar las Cookies
 
 ### 6.1 Panel de preferencias del Sitio
 
-El Sitio no tiene panel de preferencias de cookies porque no instala cookies no esenciales. Si en el futuro se incorporan, el panel estará disponible en el pie de página del Sitio.
+Al entrar por primera vez le mostramos un aviso para aceptar o rechazar las cookies de marketing. Puede cambiar su decisión en cualquier momento desde el panel de preferencias de cookies, disponible en el pie de página del Sitio.
 
 ### 6.2 Configuración del navegador
 
@@ -98,15 +103,16 @@ Tenga en cuenta que la desactivación de cookies puede afectar la funcionalidad 
 
 ### 6.3 Herramientas de opt-out de terceros
 
-Como el Sitio no usa Google Analytics ni cookies de publicidad digital, no necesita instalar ninguna herramienta de inhabilitación (opt-out) de terceros para usarlo.
+Además del panel del Sitio, puede gestionar los anuncios que ve en Facebook e Instagram desde su cuenta de Meta, en la sección de preferencias de anuncios, y rechazar las cookies de Meta Pixel en nuestro aviso de cookies.
 
 ## 7. Cookies de Terceros y Transferencias Internacionales
 
-El Sitio no integra servicios de terceros que instalen cookies de seguimiento o publicidad. La entrega, la seguridad y la analítica agregada del Sitio se apoyan en Cloudflare, cuyos servidores pueden estar ubicados fuera de México:
+La medición publicitaria del Sitio se apoya en Meta Platforms, Inc., y la entrega, la seguridad y la analítica agregada en Cloudflare. Los servidores de ambos pueden estar ubicados fuera de México:
 
+-   **Meta Platforms, Inc. (Meta Pixel), solo con su consentimiento:** [Política de cookies de Meta](https://www.facebook.com/privacy/policies/cookies/)
 -   **Cloudflare, Inc. (incluye Cloudflare Web Analytics):** [Política de privacidad de Cloudflare](https://www.cloudflare.com/privacypolicy/)
 
-Le recomendamos revisar la política de privacidad de este proveedor para comprender cómo trata sus datos.
+Le recomendamos revisar la política de privacidad de estos proveedores para comprender cómo tratan sus datos.
 
 ## 8. Cookies y Menores de Edad
 
